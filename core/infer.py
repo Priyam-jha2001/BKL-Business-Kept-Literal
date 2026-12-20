@@ -33,7 +33,8 @@ def generate_local(model, tokenizer, emails, shots=()):
 
 def hosted_response(email):
     """Full Gemini response for one email (answer text plus token counts)."""
-    return genai.Client().models.generate_content(
+    client = genai.Client()  # keep a reference: an unreferenced client can be closed mid-request
+    return client.models.generate_content(
         model=HOSTED_MODEL,
         contents=email,
         config=types.GenerateContentConfig(
