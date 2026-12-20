@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>BKL &mdash; Business, Kept Literal</title>
+  <link rel="icon" href="favicon.png">
+  <link rel="stylesheet" href="style.css?v=7">
+  <script>
+    if (performance.getEntriesByType("navigation")[0].type === "reload") sessionStorage.clear();
+    if (!sessionStorage.getItem("introSeen")) document.documentElement.classList.add("intro");
+  </script>
+</head>
+<body>
+  <div id="intro">
+    <img id="intro-logo" src="logo.png" alt="BKL - Business, Kept Literal">
+    <p>Click anywhere to start</p>
+  </div>
+  <header>
+    <span class="logo"><img src="logo_mark.png" alt="">BKL &mdash; Business, Kept Literal</span>
+    <nav><a href="index.html" class="active">Simplify</a><a href="compare.html">Compare models</a></nav>
+  </header>
+  <main>
+    <h1>What does this email actually want from you?</h1>
+    <p class="lead">Paste a work email. Get the plain meaning, the asks, deadlines and people, with nothing invented.</p>
+    <div class="columns">
+      <section class="card">
+        <h2>Your email</h2>
+        <div class="chips" id="examples"><span class="chips-label">Example emails:</span></div>
+        <textarea id="email" autocomplete="off" placeholder="Paste your email here"></textarea>
+        <div class="models">
+          <label><input type="radio" name="model" value="tuned" checked> Tuned <small>local &middot; 1.5B + LoRA</small></label>
+          <label><input type="radio" name="model" value="hosted"> Hosted <small>large cloud model</small></label>
+          <label><input type="radio" name="model" value="base"> Base <small>local &middot; no tuning</small></label>
+        </div>
+        <button class="primary" id="simplify">Simplify email</button>
+      </section>
+      <section class="card">
+        <h2>Plain meaning</h2>
+        <div id="result"><p class="muted">The answer appears here.</p></div>
+      </section>
+    </div>
+  </main>
+  <div id="overlay" hidden>
+    <div class="overlay-card">
+      <img id="overlay-img" alt="" onerror="this.hidden = true">
+      <p id="overlay-line"></p>
+      <p class="muted" id="overlay-status"></p>
+    </div>
+  </div>
+  <script src="app.js?v=7"></script>
+  <script>initIntro(); initSimplify();</script>
+</body>
+</html>

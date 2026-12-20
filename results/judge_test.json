@@ -1,0 +1,18 @@
+{
+  "base3": {
+    "summaries": 42,
+    "faithful_rate": 0.643
+  },
+  "tuned": {
+    "summaries": 50,
+    "faithful_rate": 0.8
+  },
+  "mixed": {
+    "summaries": 49,
+    "faithful_rate": 0.898
+  },
+  "hosted": {
+    "summaries": 50,
+    "faithful_rate": 0.94
+  }
+}

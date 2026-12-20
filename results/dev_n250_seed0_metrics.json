@@ -1,0 +1,17 @@
+{
+  "emails": 389,
+  "asks_precision": 0.556,
+  "asks_recall": 0.466,
+  "asks_f1": 0.507,
+  "owner_acc": 0.387,
+  "due_em": 0.944,
+  "meetings_f1": 0.167,
+  "shared_f1": 0.399,
+  "people_f1": 0.066,
+  "needs_reply_acc": 0.823,
+  "invented_ask_rate": 0.194,
+  "valid_json": 0.995,
+  "answer_words": 52.337,
+  "summary_words": 22.92,
+  "seconds_per_email": 1.199
+}

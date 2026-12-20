@@ -1,0 +1,29 @@
+[project]
+name = "bkl"
+version = "0.1.0"
+description = "BKL - Business, Kept Literal: a QLoRA-tuned 1.5B model that turns a work email into a plain-English action card"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "accelerate>=1.16.0",
+    "bitsandbytes>=0.51.0",
+    "datasets>=5.2.0",
+    "fastapi>=0.168.3",
+    "google-genai>=3.12.0",
+    "matplotlib>=3.11.2",
+    "peft>=0.22.0",
+    "torch>=2.11.0",
+    "transformers>=5.27.1",
+    "trl>=1.20.0",
+    "uvicorn>=0.58.0",
+]
+
+[tool.uv]
+environments = ["sys_platform == 'win32'", "sys_platform == 'linux'"]
+
+[[tool.uv.index]]
+name = "pytorch-cu128"
+url = "https://download.pytorch.org/whl/cu128"
+explicit = true
+
+[tool.uv.sources]
+torch = { index = "pytorch-cu128" }

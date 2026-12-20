@@ -1,0 +1,2 @@
+# Keep JSONL files byte-for-byte (LF endings), so the SHA-256 of data/test.jsonl matches on every checkout
+*.jsonl -text

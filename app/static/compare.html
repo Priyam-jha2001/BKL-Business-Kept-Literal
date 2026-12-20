@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Compare models - BKL</title>
+  <link rel="icon" href="favicon.png">
+  <link rel="stylesheet" href="style.css?v=7">
+  <script>
+    if (performance.getEntriesByType("navigation")[0].type === "reload") {
+      sessionStorage.clear();
+      location.replace("index.html");
+    }
+    if (!sessionStorage.getItem("introSeen")) document.documentElement.classList.add("intro");
+  </script>
+</head>
+<body>
+  <div id="intro">
+    <img id="intro-logo" src="logo.png" alt="BKL - Business, Kept Literal">
+    <p>Click anywhere to start</p>
+  </div>
+  <header>
+    <span class="logo"><img src="logo_mark.png" alt="">BKL &mdash; Business, Kept Literal</span>
+    <nav><a href="index.html">Simplify</a><a href="compare.html" class="active">Compare models</a></nav>
+  </header>
+  <main class="wide">
+    <h1>Compare models</h1>
+    <p class="lead">The same email, answered by all three models.</p>
+    <p class="muted" id="note"></p>
+    <div class="four">
+      <section class="card original"><h2>Original email</h2><pre id="original-email"></pre></section>
+      <section class="card highlight"><h2>Tuned</h2><div id="result-tuned"></div></section>
+      <section class="card"><h2>Hosted</h2><div id="result-hosted"></div></section>
+      <section class="card"><h2>Base</h2><div id="result-base"></div></section>
+    </div>
+  </main>
+  <div id="overlay" hidden>
+    <div class="overlay-card">
+      <img id="overlay-img" alt="" onerror="this.hidden = true">
+      <p id="overlay-line"></p>
+      <p class="muted" id="overlay-status"></p>
+    </div>
+  </div>
+  <script src="app.js?v=7"></script>
+  <script>initIntro(); initCompare();</script>
+</body>
+</html>

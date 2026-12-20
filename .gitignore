@@ -1,0 +1,13 @@
+# Python environment and caches
+.venv/
+__pycache__/
+
+# Secrets (the Gemini key lives in the GEMINI_API_KEY environment variable)
+.env
+
+# Large or local-only files
+data/raw/
+checkpoints/
+archive_v1/checkpoints/
+scratch/
+results/judge_dev_sheet_backup.csv
